@@ -1,0 +1,16 @@
+name: 0dtebot
+type: remote
+meta:
+  category: devops
+  tags:
+    - trading
+    - code-review
+    - python
+    - remote
+about:
+  title: 0DTE Bot Trading Bot Checker
+  description: Your AI checks your own Python trading bot code for 26 safety issues (close times, unconfirmed exits, empty broker reads, duplicate orders). Read-only, no code is sent to the server.
+  icon: https://0dtebot.com/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.0dtebot.com/mcp
